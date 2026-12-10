@@ -25,7 +25,7 @@ export const profile = {
     { label: { th: "ชื่อเล่น", en: "Nickname" }, value: { th: "เซน", en: "Zen" } },
     { label: { th: "อายุ", en: "Age" }, value: { th: "17 ปี", en: "17" } },
     { label: { th: "โรงเรียน", en: "School" }, value: { th: "โรงเรียนวิทยาศาสตร์จุฬาภรณราชวิทยาลัย พิษณุโลก", en: "Princess Chulabhorn Science High School Phitsanulok" } },
-    { label: { th: "ภาษา", en: "Languages" }, value: { th: "ไทย, อังกฤษ (EF SET B1)", en: "Thai, English (EF SET B1)" } },
+    { label: { th: "ตำแหน่ง", en: "Position" }, value: { th: "CFO & Founder of z2zs", en: "CFO & Founder of z2zs" } },
     { label: { th: "อีเมล", en: "Email" }, value: { th: "patcharadanai@z2zs.space", en: "patcharadanai@z2zs.space" } },
   ],
 };
