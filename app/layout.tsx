@@ -6,7 +6,7 @@ import "./globals.css";
 
 const prompt = Prompt({ subsets: ["latin", "thai"], weight: ["400", "500", "600", "700", "800"], variable: "--font-prompt" });
 
-export const metadata: Metadata = { title: `${profile.name.en} | Portfolio`, description: profile.tagline.en };
+export const metadata: Metadata = { title: `${profile.short} | Portfolio`, description: profile.tagline.en };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

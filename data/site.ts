@@ -5,7 +5,7 @@ export type T = { th: string; en: string };
 
 export const profile = {
   name: { th: "ชื่อ นามสกุล", en: "Your Name" },
-  short: "YourName",
+  short: "เซน",
   role: { th: "Frontend Developer & Designer", en: "Frontend Developer & Designer" },
   tagline: {
     th: "ความสำเร็จไม่ได้ขึ้นอยู่กับอายุ แต่มาจากความคิด",
