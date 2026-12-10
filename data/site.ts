@@ -252,7 +252,7 @@ export const experience = {
       th: "ผ่านการคัดเลือกเข้าค่าย 1 โอลิมปิกวิชาการ สอวน. วิชาคอมพิวเตอร์ 2 ปีติดต่อกัน (ศูนย์คณะวิทยาศาสตร์ มหาวิทยาลัยนเรศวร) ได้ฝึกอัลกอริทึมและการเขียนโปรแกรมแข่งขันกับเพื่อนจากหลายโรงเรียน",
       en: "Selected for POSN Olympiad Camp 1 in Computer two years in a row (Naresuan University center), training in algorithms and competitive programming with students from many schools.",
     },
-    photos: [asset("/experience/posn-ceremony.jpg"), asset("/experience/posn-group.jpg")],
+    photos: [asset("/experience/posn-ceremony.jpg"), asset("/experience/posn-group.jpg"), asset("/experience/posn2-ceremony.jpg"), asset("/experience/posn2-portrait.jpg")],
   },
   ],
   activities: [
