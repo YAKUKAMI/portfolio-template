@@ -113,7 +113,9 @@ export const experience = {
   ],
 };
 
-// icon: slug from https://devicon.dev (omit to show initials)
+// icon: slug from https://devicon.dev, or src: full image URL (omit both to show initials)
+const lobe = (slug: string) => `https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/${slug}.svg`;
+
 export const skills = {
   programming: [
     { name: "Python", icon: "python" },
@@ -138,7 +140,16 @@ export const skills = {
     { name: "CapCut" },
     { name: "Microsoft 365" },
   ],
-  ai: [{ name: "ChatGPT" }, { name: "Claude" }, { name: "Gemini" }, { name: "Cursor" }, { name: "Grok" }, { name: "Muse" }, { name: "Z.ai" }],
+  // AI brand icons from https://lobehub.com/icons (devicon has none)
+  ai: [
+    { name: "ChatGPT", src: lobe("openai") },
+    { name: "Claude", src: lobe("claude-color") },
+    { name: "Gemini", src: lobe("gemini-color") },
+    { name: "Cursor", src: lobe("cursor") },
+    { name: "Grok", src: lobe("grok") },
+    { name: "Muse", src: lobe("muse") },
+    { name: "Z.ai", src: lobe("zai") },
+  ],
 };
 
 export type Certificate = { title: string; issuer: string; category: string; image?: string };
