@@ -19,6 +19,7 @@ export const profile = {
   },
   quote: { th: "ผมอยากเปลี่ยนประเทศไทย ให้เป็นประเทศแนวหน้าของโลก", en: "I want to change Thailand into one of the world's leading nations." },
   photo: asset("/me.png"),
+  heroPhoto: asset("/me-hero.png"),
   cv: "", // e.g. asset("/files/cv.pdf")
   email: "patcharadanai@z2zs.space",
   info: [

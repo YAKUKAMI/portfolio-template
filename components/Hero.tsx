@@ -42,9 +42,9 @@ export function Hero() {
 
         <div className="relative order-1 mx-auto w-[340px] md:order-2">
           <div className="absolute inset-x-0 bottom-0 mx-auto h-[72%] w-full rounded-t-full bg-sky" />
-          {profile.photo ? (
+          {profile.heroPhoto ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={profile.photo} alt={t(profile.name)} className="relative mx-auto max-h-[460px]" />
+            <img src={profile.heroPhoto} alt={t(profile.name)} className="relative mx-auto max-h-[460px]" />
           ) : (
             <div className="relative h-[420px] w-[300px]" />
           )}
