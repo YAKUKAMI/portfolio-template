@@ -156,6 +156,19 @@ export const projects: Project[] = [
     url: "https://sapa-activities.web.app",
   },
   {
+    title: "Floodworks",
+    subtitle: { th: "เกมวางแผนรับมือน้ำท่วม", en: "Flood-defense strategy game" },
+    year: "2026",
+    category: "Game",
+    active: true,
+    desc: {
+      th: "เกมวางแผนปกป้องชุมชนจากน้ำท่วม สร้างแนวกั้น บ่อรับน้ำ คลอง ประตูน้ำ และปั๊ม ภายใต้งบจำกัด แล้วปล่อยน้ำทดสอบด้วยระบบจำลองการไหลของน้ำ มีภาษาไทย/อังกฤษ พัฒนาสำหรับโครงการ NSC",
+      en: "Protect communities from floods by building levees, basins, canals, gates and pumps on a budget, then test them with a water-flow simulation. Thai/English UI. Built for the NSC competition.",
+    },
+    tags: ["Unity", "C#", "Blender"],
+    image: asset("/projects/floodworks.jpg"),
+  },
+  {
     title: "JARVIS",
     subtitle: { th: "ผู้ช่วยส่วนตัวบน Windows", en: "Personal assistant for Windows" },
     year: "2026",
