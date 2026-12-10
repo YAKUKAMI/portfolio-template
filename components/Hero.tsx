@@ -61,7 +61,7 @@ export function Hero() {
         <div className="flex justify-center">
           {profile.photo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={profile.photo} alt={t(profile.name)} className="max-h-[520px] rounded-3xl border border-line object-cover shadow-2xl shadow-accent/20" />
+            <img src={profile.photo} alt={t(profile.name)} className="max-h-[520px] drop-shadow-[0_20px_40px_rgba(124,92,255,0.35)]" />
           ) : (
             <div className="aspect-square w-72 rounded-full bg-gradient-to-br from-accent to-accent2 opacity-80 blur-[1px]" />
           )}
