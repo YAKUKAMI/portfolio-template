@@ -18,8 +18,8 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
       <nav className="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-line bg-card/90 py-2 pl-2 pr-2 shadow-[0_8px_30px_rgba(10,36,70,0.08)] backdrop-blur">
         <a href="#home" className="flex items-center gap-2 font-bold">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-sm text-white">{profile.short.slice(0, 1)}</span>
-          {profile.short}.
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-sm text-white">{profile.brand.slice(0, 1)}</span>
+          {profile.brand}.
         </a>
         <ul className="hidden gap-7 text-sm lg:flex">
           {links.map((l) => (
