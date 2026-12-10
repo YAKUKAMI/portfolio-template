@@ -183,6 +183,19 @@ export const projects: Project[] = [
     image: asset("/projects/floodworks.jpg"),
   },
   {
+    title: "ReMind",
+    subtitle: { th: "เกมต่อคำภาษาไทยฟื้นฟูผู้ป่วยหลอดเลือดสมอง", en: "Thai word game for stroke rehabilitation" },
+    year: "2026",
+    category: "Mobile App",
+    active: true,
+    desc: {
+      th: "เกมต่อคำภาษาไทยช่วยผู้ป่วยหลอดเลือดสมองฝึกนึกคำและภาษา ลากตัวอักษรใส่ช่องให้ตรงกับภาพ ฟังเสียงอ่านได้ ตอบผิดไม่เสียชีวิต มีโหมดตัวใหญ่สำหรับผู้สูงอายุ",
+      en: "A Thai word-building game that helps stroke survivors practice word retrieval. Drag letters to spell the pictured word, hear it read aloud, no penalty for mistakes, and a large-text accessibility mode.",
+    },
+    tags: ["React Native", "Expo", "TypeScript"],
+    image: asset("/projects/remind.jpg"),
+  },
+  {
     title: "JARVIS",
     subtitle: { th: "ผู้ช่วยส่วนตัวบน Windows", en: "Personal assistant for Windows" },
     year: "2026",
@@ -210,7 +223,17 @@ export const projects: Project[] = [
 ];
 
 export const experience = {
-  kosen: {
+  highlights: [
+  {
+    title: { th: "ตัวแทนประเทศไทย HKICO รอบ Final", en: "Thailand representative, HKICO Final Round" },
+    place: { th: "เหรียญทองแดง · Python ระดับ Senior · 2026", en: "Bronze Award · Python, Senior · 2026" },
+    story: {
+      th: "เป็นตัวแทนประเทศไทยแข่งขัน Hong Kong International Computational Olympiad (HKICO) รอบ Final 2025-2026 ได้เหรียญทองแดง และได้รับเกียรติในพิธีเชิดชูเกียรตินักเรียนผลงานดีเด่น จังหวัดพิษณุโลก",
+      en: "Represented Thailand at the Hong Kong International Computational Olympiad (HKICO) Final Round 2025-2026, won a Bronze Award, and was honored at Phitsanulok's ceremony for outstanding students.",
+    },
+    photos: [asset("/experience/hkico.jpg")],
+  },
+  {
     title: { th: "นำเสนอโครงงานที่ KOSEN Nagano College", en: "Project presentation at KOSEN Nagano College" },
     place: { th: "ประเทศญี่ปุ่น · 2026", en: "Japan · 2026" },
     story: {
@@ -219,6 +242,7 @@ export const experience = {
     },
     photos: [asset("/kosen/team.jpg"), asset("/kosen/visit.jpg")],
   },
+  ],
   activities: [
     { th: "สภานักเรียน ตำแหน่งโสตทัศนูปกรณ์", en: "Student council, audio-visual officer" },
     { th: "สตาฟงาน Thailand-Japan Game Programming Hackathon 2026", en: "Staff, Thailand-Japan Game Programming Hackathon 2026" },
@@ -272,7 +296,7 @@ export type Certificate = { title: string; issuer: string; category: string; ima
 const cer = (file: string) => asset(`/cer/${file}.jpg`);
 
 export const certificates: Certificate[] = [
-  { title: "Bronze Award – HKICO Final Round 2025-2026 (Python, Senior)", issuer: "Hong Kong International Computational Olympiad", category: "Competitions", image: cer("hkico-final-bronze-2026") },
+  { title: "Bronze Award – HKICO Final Round 2025-2026 (Python, Senior) · Thailand representative", issuer: "Hong Kong International Computational Olympiad", category: "Competitions", image: cer("hkico-final-bronze-2026") },
   { title: "Bronze Award – HKICO Heat Round 2025-2026 (Python, Senior)", issuer: "Hong Kong International Computational Olympiad", category: "Competitions", image: cer("hkico-heat-bronze-2025") },
   { title: "Top 36 Finalist – Thailand Robot & Coding Challenge 2026 (Python)", issuer: "Kasetsart University", category: "Competitions", image: cer("robot-coding-challenge-2026") },
   { title: "KMUTNB Innovation Award 2026 – MRI Brain Tumor Localization (Attention U-Net)", issuer: "KMUTNB", category: "Competitions", image: cer("kmutnb-innovation-award-2026") },
