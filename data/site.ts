@@ -199,6 +199,8 @@ export const experience = {
 };
 
 // icon: slug from https://devicon.dev, or src: full image URL (omit both to show initials)
+// Brand icons devicon lacks, from https://icon-sets.iconify.design
+const iconify = (name: string) => `https://api.iconify.design/${name}.svg`;
 const lobe = (slug: string) => `https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/${slug}.svg`;
 
 export const skills = {
@@ -222,8 +224,8 @@ export const skills = {
     { name: "Docker", icon: "docker" },
     { name: "Figma", icon: "figma" },
     { name: "Canva", icon: "canva" },
-    { name: "CapCut" },
-    { name: "Microsoft 365" },
+    { name: "CapCut", src: iconify("selfhst/capcut") },
+    { name: "Microsoft 365", src: iconify("selfhst/microsoft-365") },
   ],
   // AI brand icons from https://lobehub.com/icons (devicon has none)
   ai: [
