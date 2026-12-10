@@ -18,7 +18,7 @@ export const profile = {
     en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I usually lead the teams I compete with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am CFO & Founder of z2zs.",
   },
   quote: { th: "ผมอยากเปลี่ยนประเทศไทย ให้เป็นประเทศแนวหน้าของโลก", en: "I want to change Thailand into one of the world's leading nations." },
-  heroPhoto: asset("/me-hero.png"),
+  heroPhoto: asset("/me.png"),
   aboutPhoto: asset("/me-about.jpg"), // full photo with background, cropped 4:5
   cv: "", // e.g. asset("/files/cv.pdf")
   email: "patcharadanai@z2zs.space",
