@@ -21,9 +21,13 @@ export function Projects() {
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((p) => (
           <article key={p.title} className="overflow-hidden rounded-2xl border border-line bg-card p-2 transition hover:-translate-y-1 hover:shadow-xl">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-gradient-to-br from-soft to-sky/40">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-gradient-to-br from-soft to-sky/40">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              {p.image && <img src={p.image} alt={p.title} className="h-full w-full object-cover" />}
+              {p.image ? (
+                <img src={p.image} alt={p.title} className="h-full w-full object-cover object-top" loading="lazy" />
+              ) : (
+                <span className="flex h-full items-center justify-center text-3xl font-bold text-primary/70">{p.title}</span>
+              )}
               {p.featured && <span className="absolute left-2 top-2 rounded-md bg-navy px-2 py-0.5 text-[10px] font-bold tracking-wider text-white">FEATURED</span>}
               <span className={`absolute right-2 top-2 rounded-full px-2 py-0.5 text-[10px] font-semibold text-white ${p.active ? "bg-emerald-500" : "bg-ink/70"}`}>
                 {p.active ? "Active" : "Not Active"}
@@ -41,7 +45,7 @@ export function Projects() {
               </div>
               {p.url && (
                 <a href={p.url} target="_blank" rel="noreferrer" className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
-                  {t({ th: "ดูโค้ด", en: "View code" })} <ArrowUpRight size={12} />
+                  {p.url.includes("github.com") ? t({ th: "ดูโค้ด", en: "View code" }) : t({ th: "เปิดเว็บ", en: "Visit site" })} <ArrowUpRight size={12} />
                 </a>
               )}
             </div>
