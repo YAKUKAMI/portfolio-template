@@ -1,81 +1,88 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { profile, services, socials, stats } from "@/data/site";
+import { ArrowRight, ArrowUpRight, Quote, Sparkles } from "lucide-react";
+import { marquee, profile, services, socials } from "@/data/site";
 import { useLang } from "./lang";
+import { Eyebrow, SocialIcon } from "./Section";
 
-function CountUp({ to }: { to: number }) {
-  const [n, setN] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) return;
-      obs.disconnect();
-      const start = performance.now();
-      const step = (now: number) => {
-        const p = Math.min((now - start) / 1500, 1);
-        setN(Math.round(to * (1 - Math.pow(1 - p, 3))));
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, [to]);
-  return <span ref={ref}>{n.toLocaleString()}</span>;
-}
-
-function Marquee({ items }: { items: string[] }) {
-  const row = [...items, ...items];
+function HireBadge() {
+  const text = "HIRE ME • HIRE ME • ";
   return (
-    <div className="overflow-hidden border-y border-line py-3">
-      <div className="marquee gap-8 text-lg font-semibold text-gray-400">
-        {row.map((s, i) => <span key={i} className="whitespace-nowrap">{s} •</span>)}
-      </div>
-    </div>
+    <a href="#contact" className="relative flex h-24 w-24 items-center justify-center rounded-full bg-white shadow-lg">
+      <svg viewBox="0 0 100 100" className="spin-slow absolute inset-0">
+        <defs><path id="circle" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0" /></defs>
+        <text className="fill-ink text-[10px] font-bold tracking-[4px]"><textPath href="#circle" textLength="224" lengthAdjust="spacing">{text}</textPath></text>
+      </svg>
+      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white"><ArrowUpRight size={18} /></span>
+    </a>
   );
 }
 
 export function Hero() {
   const { t } = useLang();
   return (
-    <section id="home" className="pt-28">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2">
-        <div>
-          <p className="text-accent2">{t({ th: "สวัสดีครับ!", en: "Hello!" })}</p>
-          <h1 className="mt-3 text-4xl font-extrabold leading-tight md:text-6xl">
-            {t({ th: "ผม", en: "I'm " })}
-            <span className="bg-gradient-to-r from-accent to-accent2 bg-clip-text text-transparent">{t(profile.name)}</span>
-          </h1>
-          <p className="mt-4 text-lg text-gray-300">{t(profile.role)}</p>
-          <p className="mt-6 max-w-md text-gray-400">{t(profile.tagline)}</p>
-          <div className="mt-8 flex gap-4">
-            <a href="#projects" className="rounded-full bg-accent px-6 py-3 font-semibold">{t({ th: "ผลงาน", en: "Portfolio" })}</a>
-            <a href="#contact" className="rounded-full border border-line px-6 py-3 font-semibold">{t({ th: "จ้างงาน", en: "Hire Me" })}</a>
-          </div>
-          <div className="mt-8 flex flex-wrap gap-4 text-sm text-gray-400">
-            {socials.map((s) => <a key={s.name} href={s.url} target="_blank" rel="noreferrer" className="hover:text-white">{s.name}</a>)}
-          </div>
+    <section id="home" className="grid-bg relative overflow-hidden pt-28">
+      <div className="mx-auto max-w-6xl px-6 text-center">
+        <div className="flex justify-center"><Eyebrow>{t({ th: "สวัสดีครับ!", en: "Hello!" })}</Eyebrow></div>
+        <h1 className="mt-4 text-5xl font-bold md:text-7xl">
+          {t({ th: "ผม ", en: "I'm " })}
+          <span className="italic text-primary">{t(profile.name)}</span>
+        </h1>
+        <p className="mt-4 text-lg text-muted">{t(profile.role)}</p>
+      </div>
+
+      <div className="relative mx-auto mt-6 grid max-w-6xl items-end gap-8 px-6 md:grid-cols-[1fr_auto_1fr]">
+        <div className="order-2 pb-16 md:order-1">
+          <Quote className="fill-primary text-primary" size={28} />
+          <p className="mt-3 max-w-xs text-muted">{t(profile.tagline)}</p>
+          <p className="mt-10 font-bold text-primary">
+            {profile.highlight.value} {t(profile.highlight.label)}
+          </p>
+          <p className="text-xs text-muted2">{t(profile.highlight.sub)}</p>
         </div>
-        <div className="flex justify-center">
+
+        <div className="relative order-1 mx-auto w-[340px] md:order-2">
+          <div className="absolute inset-x-0 bottom-0 mx-auto h-[72%] w-full rounded-t-full bg-sky" />
           {profile.photo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={profile.photo} alt={t(profile.name)} className="max-h-[520px] drop-shadow-[0_20px_40px_rgba(124,92,255,0.35)]" />
+            <img src={profile.photo} alt={t(profile.name)} className="relative mx-auto max-h-[460px]" />
           ) : (
-            <div className="aspect-square w-72 rounded-full bg-gradient-to-br from-accent to-accent2 opacity-80 blur-[1px]" />
+            <div className="relative h-[420px] w-[300px]" />
           )}
+          <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full bg-white p-1.5 shadow-lg">
+            <a href="#projects" className="flex items-center gap-3 whitespace-nowrap rounded-full bg-navy py-2 pl-5 pr-2 text-sm font-semibold text-white">
+              {t({ th: "ผลงาน", en: "Portfolio" })}
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary"><ArrowRight size={14} /></span>
+            </a>
+            <a href="#contact" className="whitespace-nowrap px-4 text-sm font-semibold">{t({ th: "จ้างงาน", en: "Hire Me" })}</a>
+          </div>
+        </div>
+
+        <div className="order-3 flex flex-col items-end gap-6 pb-16">
+          <HireBadge />
+          <div className="flex max-w-[260px] flex-wrap justify-end gap-2">
+            {services.map((s, i) => (
+              <span key={s} className={`rounded-full px-3 py-1.5 text-xs font-medium text-white ${i % 2 ? "bg-primary" : "bg-navy"}`}>{s}</span>
+            ))}
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-white"><Sparkles size={12} /></span>
+          </div>
+          <div className="text-right">
+            <p className="mb-2 text-xs italic text-muted2">{t({ th: "ติดตามผมได้ที่", en: "Follow me on" })}</p>
+            <div className="flex flex-wrap justify-end gap-2">
+              {socials.map((s) => <SocialIcon key={s.name} s={s} />)}
+            </div>
+          </div>
         </div>
       </div>
-      <Marquee items={Array(6).fill("HIRE ME")} />
-      <Marquee items={services} />
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-16 md:grid-cols-4">
-        {stats.map((s, i) => (
-          <div key={i} className="rounded-2xl border border-line bg-card p-6 text-center">
-            <div className="text-3xl font-bold text-accent2"><CountUp to={s.value} />{s.suffix}</div>
-            <div className="mt-2 text-sm text-gray-400">{t(s.label)}</div>
-          </div>
-        ))}
+
+      <div className="overflow-hidden bg-navy py-4">
+        <div className="marquee items-center text-xl font-semibold text-white">
+          {[...marquee, ...marquee, ...marquee, ...marquee].map((s, i) => (
+            <span key={i} className="flex items-center whitespace-nowrap">
+              <span className="px-8">{s}</span>
+              <span className="text-sky">✦</span>
+            </span>
+          ))}
+        </div>
       </div>
     </section>
   );

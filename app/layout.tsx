@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
-import { Prompt } from "next/font/google";
+import { DM_Sans, Noto_Sans_Thai } from "next/font/google";
 import { LangProvider } from "@/components/lang";
 import { profile } from "@/data/site";
 import "./globals.css";
 
-const prompt = Prompt({ subsets: ["latin", "thai"], weight: ["400", "500", "600", "700", "800"], variable: "--font-prompt" });
+const dm = DM_Sans({ subsets: ["latin"], variable: "--font-dm" });
+const thai = Noto_Sans_Thai({ subsets: ["thai"], weight: ["400", "500", "600", "700"], variable: "--font-thai" });
 
 export const metadata: Metadata = { title: `${profile.short} | Portfolio`, description: profile.tagline.en };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="th" className={prompt.variable}>
+    <html lang="th" className={`${dm.variable} ${thai.variable}`}>
       <body className="font-sans antialiased">
         <LangProvider>{children}</LangProvider>
       </body>

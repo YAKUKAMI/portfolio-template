@@ -4,33 +4,39 @@ import { projects } from "@/data/site";
 import { useLang } from "./lang";
 import { Section, FilterTabs, categoriesOf } from "./Section";
 
-const badge = { Featured: "bg-accent", Active: "bg-emerald-600", "Not Active": "bg-gray-600" };
-
 export function Projects() {
   const { t } = useLang();
   const [cat, setCat] = useState("All");
   const shown = projects.filter((p) => cat === "All" || p.category === cat);
   return (
-    <Section id="projects" eyebrow={t({ th: "ผลงาน", en: "Portfolio" })} title={t({ th: "โปรเจกต์ของผม", en: "My Projects" })}>
+    <Section
+      id="projects"
+      eyebrow={t({ th: "ผลงาน", en: "Portfolio" })}
+      title={t({ th: "โปรเจกต์", en: "My" })}
+      accent={t({ th: "ของผม", en: "Projects" })}
+      sub={t({ th: "ผลงานและโปรเจกต์ที่ผ่านมา", en: "Past work and projects" })}
+    >
       <FilterTabs options={categoriesOf(projects)} value={cat} onChange={setCat} />
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {shown.map((p) => (
-          <article key={p.title} className="overflow-hidden rounded-2xl border border-line bg-card transition hover:-translate-y-1 hover:border-accent">
-            <div className="relative aspect-video bg-gradient-to-br from-accent/30 to-accent2/20">
+          <article key={p.title} className="overflow-hidden rounded-2xl border border-line bg-white p-2 transition hover:-translate-y-1 hover:shadow-xl">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-gradient-to-br from-soft to-sky/40">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {p.image && <img src={p.image} alt={p.title} className="h-full w-full object-cover" />}
-              <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold ${badge[p.status]}`}>{p.status}</span>
+              {p.featured && <span className="absolute left-2 top-2 rounded-md bg-navy px-2 py-0.5 text-[10px] font-bold tracking-wider text-white">FEATURED</span>}
+              <span className={`absolute right-2 top-2 rounded-full px-2 py-0.5 text-[10px] font-semibold text-white ${p.active ? "bg-emerald-500" : "bg-ink/70"}`}>
+                {p.active ? "Active" : "Not Active"}
+              </span>
             </div>
-            <div className="p-5">
-              <div className="flex items-baseline justify-between">
-                <h3 className="text-lg font-bold">{p.title}</h3>
-                <span className="text-sm text-gray-500">{p.year}</span>
+            <div className="p-3">
+              <span className="rounded-md bg-soft px-2 py-0.5 text-[10px] text-primary">{p.category}</span>
+              <h3 className="mt-2 font-bold">{p.title}</h3>
+              <p className="text-xs text-muted">{p.subtitle} · {p.year}</p>
+              <p className="mt-2 line-clamp-2 text-sm text-muted">{t(p.desc)}</p>
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {p.tags.slice(0, 3).map((tag) => <span key={tag} className="rounded-full border border-line px-2 py-0.5 text-[10px]">{tag}</span>)}
+                {p.tags.length > 3 && <span className="text-[10px] text-muted2">+{p.tags.length - 3}</span>}
               </div>
-              <p className="mt-2 text-sm text-gray-400">{t(p.desc)}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {p.tags.map((tag) => <span key={tag} className="rounded-md bg-line px-2 py-0.5 text-xs">{tag}</span>)}
-              </div>
-              {p.url && <a href={p.url} className="mt-4 inline-block text-sm text-accent2">{t({ th: "ดูรายละเอียด →", en: "View Details →" })}</a>}
             </div>
           </article>
         ))}
