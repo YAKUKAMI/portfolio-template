@@ -156,6 +156,20 @@ export const projects: Project[] = [
     url: "https://sapa-activities.web.app",
   },
   {
+    title: "Khao Yai SafeTrail",
+    subtitle: { th: "เว็บแจ้งเหตุไฟป่าเขาใหญ่", en: "Khao Yai wildfire reporting app" },
+    year: "2026",
+    category: "Web Development",
+    active: true,
+    desc: {
+      th: "เว็บแอปสำหรับนักท่องเที่ยวเขาใหญ่ แจ้งเตือนเมื่อมีไฟป่าในระยะ 5 กม. นำทางไปจุดปลอดภัยที่ใกล้ที่สุด แจ้งเหตุไฟป่า ควัน หรือคนเจ็บพร้อมพิกัด GPS และกดขอความช่วยเหลือ SOS ได้ รองรับ 4 ภาษา",
+      en: "A web app for Khao Yai visitors: alerts when a wildfire is within 5 km, guides you to the nearest safe zone, reports fire, smoke or injuries with GPS location, and sends SOS. Available in 4 languages.",
+    },
+    tags: ["JavaScript", "Firebase", "Leaflet"],
+    image: asset("/projects/safetrail.jpg"),
+    url: "https://faipa-8fa0b.web.app",
+  },
+  {
     title: "Floodworks",
     subtitle: { th: "เกมวางแผนรับมือน้ำท่วม", en: "Flood-defense strategy game" },
     year: "2026",
