@@ -46,7 +46,7 @@ export const discord = "kaminozen";
 
 // icon: lucide-react icon name, see components/Stats.tsx
 export const stats = [
-  { value: 3, suffix: "+", icon: "Cpu", label: { th: "Years Coding", en: "Years Coding" }, sub: { th: "ปีที่เขียนโค้ด", en: "years of coding" } },
+  { value: 4, suffix: "+", icon: "Cpu", label: { th: "Years Coding", en: "Years Coding" }, sub: { th: "ปีที่เขียนโค้ด", en: "years of coding" } },
   { value: 20, suffix: "+", icon: "FolderGit2", label: { th: "Projects", en: "Projects" }, sub: { th: "โปรเจกต์ที่ทำ", en: "projects built" } },
   { value: 18, suffix: "", icon: "TrendingUp", label: { th: "Competitions", en: "Competitions" }, sub: { th: "รายการแข่งขันที่เข้าร่วม", en: "competitions entered" } },
   { value: 4, suffix: "", icon: "Award", label: { th: "Awards", en: "Awards" }, sub: { th: "รางวัลที่ได้รับ", en: "awards won" } },
