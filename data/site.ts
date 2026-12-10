@@ -64,6 +64,7 @@ export type Project = {
   tags: string[];
   award?: T;
   image?: string;
+  video?: string;
   url?: string;
 };
 
@@ -82,6 +83,7 @@ export const projects: Project[] = [
     tags: ["Python", "nnU-Net", "SwinUNETR"],
     award: { th: "นำเสนอที่ KOSEN Nagano College ประเทศญี่ปุ่น", en: "Presented at KOSEN Nagano College, Japan" },
     image: asset("/kosen/presentation.jpg"),
+    video: asset("/videos/tuma.mp4"),
     url: "https://github.com/YAKUKAMI/TUMA---AI-assistant-project",
   },
   {
@@ -97,6 +99,7 @@ export const projects: Project[] = [
     },
     tags: ["React", "TypeScript", "Supabase", "Leaflet"],
     image: asset("/projects/waree.jpg"),
+    video: asset("/videos/waree.mp4"),
     url: "https://wareeiformation.com/",
   },
   {
