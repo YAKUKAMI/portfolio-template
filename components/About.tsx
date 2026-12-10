@@ -9,10 +9,8 @@ export function About() {
   return (
     <section id="about" className="mx-auto grid max-w-6xl scroll-mt-24 items-center gap-12 px-6 py-20 md:grid-cols-[2fr_3fr]">
       <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-gradient-to-b from-sky to-primary">
-        {profile.photo && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={profile.photo} alt="" className="absolute bottom-0 left-1/2 h-[92%] -translate-x-1/2 object-contain" />
-        )}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={profile.aboutPhoto} alt="" className="absolute inset-0 h-full w-full object-cover" />
       </div>
       <div>
         <Eyebrow>{t({ th: "เกี่ยวกับผม", en: "About me" })}</Eyebrow>
