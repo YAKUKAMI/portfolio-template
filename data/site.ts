@@ -245,6 +245,15 @@ export const experience = {
     },
     photos: [asset("/kosen/team.jpg"), asset("/kosen/visit.jpg")],
   },
+  {
+    title: { th: "ค่าย 1 สอวน. วิชาคอมพิวเตอร์", en: "POSN Camp 1 – Computer" },
+    place: { th: "โรงเรียนกำแพงเพชรพิทยาคม · 2568 และ 2569", en: "Kamphaeng Phet Pittayakom School · 2025 and 2026" },
+    story: {
+      th: "ผ่านการคัดเลือกเข้าค่าย 1 โอลิมปิกวิชาการ สอวน. วิชาคอมพิวเตอร์ 2 ปีติดต่อกัน (ศูนย์คณะวิทยาศาสตร์ มหาวิทยาลัยนเรศวร) ได้ฝึกอัลกอริทึมและการเขียนโปรแกรมแข่งขันกับเพื่อนจากหลายโรงเรียน",
+      en: "Selected for POSN Olympiad Camp 1 in Computer two years in a row (Naresuan University center), training in algorithms and competitive programming with students from many schools.",
+    },
+    photos: [asset("/experience/posn-ceremony.jpg"), asset("/experience/posn-group.jpg")],
+  },
   ],
   activities: [
     { th: "สภานักเรียน ตำแหน่งโสตทัศนูปกรณ์", en: "Student council, audio-visual officer" },
