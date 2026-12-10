@@ -16,8 +16,8 @@ export const profile = {
     en: "Tell your story here: how you started coding, what you've built, and what you believe in.",
   },
   quote: { th: "ทุกคนสามารถเป็นนวัตกรได้", en: "Anyone can be an innovator." },
-  photo: "", // e.g. "/me.png" — put the file in /public
-  cv: "", // e.g. "/files/cv.pdf"
+  photo: "", // e.g. "/portfolio-template/me.png" — file goes in /public; include the basePath from next.config.mjs
+  cv: "", // e.g. "/portfolio-template/files/cv.pdf"
   info: [
     { label: { th: "ชื่อ", en: "Name" }, value: "Your Name" },
     { label: { th: "โรงเรียน/ที่ทำงาน", en: "School/Work" }, value: "-" },
