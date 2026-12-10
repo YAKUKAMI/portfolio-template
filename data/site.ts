@@ -14,8 +14,8 @@ export const profile = {
   tagline: { th: "ทุกคนล้วนเป็นนักประดิษฐ์", en: "Everyone is an inventor." },
   highlight: { value: "22+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
   bio: {
-    th: "ผมเริ่มต้นจากการทำโปรเจกต์คอมพิวเตอร์เล็กๆ ได้ลองทดลองอะไรหลายอย่าง และพัฒนาเว็บสำหรับเปิดเพลงตามสายให้โรงเรียน จนปัจจุบันกลุ่มคนที่ช่วยกันทำโปรเจกต์นั้นได้กลายเป็นทีม และทุกงานที่ลงแข่งแบบทีม ผมเป็นหัวหน้าทีม งานที่ดีสำหรับผมไม่ใช่แค่งานที่ใช้งานได้ แต่ต้องใช้ง่าย น่าเชื่อถือ และแก้ปัญหาให้ผู้ใช้ได้จริง ตอนนี้ผมกำลังศึกษาอยู่ที่ จภ.พิษณุโลก และเป็น CFO & Founder of z2zs",
-    en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I have led every team I have competed with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am CFO & Founder of z2zs.",
+    th: "ผมเริ่มต้นจากการทำโปรเจกต์คอมพิวเตอร์เล็กๆ ได้ทดลองอะไรหลายๆ อย่าง และพัฒนาเว็บสำหรับเปิดเพลงตามสายให้โรงเรียน จนปัจจุบันกลุ่มคนที่ช่วยกันทำโปรเจกต์นั้นได้กลายเป็นทีม และทุกงานที่ลงแข่งแบบทีม ผมมักจะเป็นหัวหน้าทีม งานที่ดีสำหรับผมไม่ใช่แค่งานที่ใช้งานได้ แต่ต้องใช้ง่าย น่าเชื่อถือ และแก้ปัญหาให้ผู้ใช้ได้จริง ตอนนี้ผมกำลังศึกษาอยู่ที่ จภ.พิษณุโลก และเป็น CFO & Founder of z2zs",
+    en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I usually lead the teams I compete with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am CFO & Founder of z2zs.",
   },
   quote: { th: "ผมอยากเปลี่ยนประเทศไทย ให้เป็นประเทศแนวหน้าของโลก", en: "I want to change Thailand into one of the world's leading nations." },
   photo: asset("/me.png"),
