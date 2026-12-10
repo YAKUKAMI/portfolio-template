@@ -1,5 +1,5 @@
 "use client";
-import { profile, socials } from "@/data/site";
+import { discord, profile, socials } from "@/data/site";
 import { useLang } from "./lang";
 import { SocialIcon } from "./Section";
 
@@ -8,6 +8,7 @@ const menu = [
   { id: "about", th: "เกี่ยวกับ", en: "About" },
   { id: "projects", th: "ผลงาน", en: "Projects" },
   { id: "skills", th: "ทักษะ", en: "Skills" },
+  { id: "experience", th: "ประสบการณ์", en: "Experience" },
   { id: "certificates", th: "เกียรติบัตร", en: "Certificates" },
   { id: "contact", th: "ติดต่อ", en: "Contact" },
 ];
@@ -16,7 +17,7 @@ export function Footer() {
   const { t } = useLang();
   return (
     <footer className="px-6 pb-8">
-      <div className="mx-auto max-w-6xl rounded-3xl bg-navy p-8 text-white md:p-10">
+      <div className="mx-auto max-w-6xl rounded-3xl bg-navy p-8 text-white md:p-10 dark:border dark:border-line">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <h3 className="text-xl font-bold">{profile.short}</h3>
@@ -34,6 +35,7 @@ export function Footer() {
               {socials.map((s) => <SocialIcon key={s.name} s={s} />)}
             </div>
             <p className="mt-5 text-sm">{profile.email}</p>
+            <p className="mt-1 text-sm text-white/70">Discord: {discord}</p>
           </div>
         </div>
         <div className="mt-10 border-t border-white/10 pt-6 text-xs text-white/60">

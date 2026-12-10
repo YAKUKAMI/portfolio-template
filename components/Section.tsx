@@ -33,7 +33,7 @@ export function FilterTabs({ options, value, onChange }: { options: string[]; va
           key={o}
           onClick={() => onChange(o)}
           className={`rounded-full border px-4 py-1.5 text-xs transition ${
-            value === o ? "border-navy bg-navy text-white" : "border-line bg-white text-ink hover:border-primary"
+            value === o ? "border-navy bg-navy text-white dark:border-primary dark:bg-primary" : "border-line bg-card text-ink hover:border-primary"
           }`}
         >
           {o}
@@ -55,11 +55,11 @@ export function SocialIcon({ s, size = 36 }: { s: { name: string; url: string; i
       rel="noreferrer"
       aria-label={s.name}
       style={{ width: size, height: size }}
-      className="flex items-center justify-center rounded-full border border-line bg-white transition hover:border-primary"
+      className="flex items-center justify-center rounded-full border border-line bg-card transition hover:border-primary"
     >
       {s.icon ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={`https://cdn.simpleicons.org/${s.icon}/0b1728`} alt="" className="h-4 w-4" />
+        <img src={`https://cdn.simpleicons.org/${s.icon}/0b1728`} alt="" className="h-4 w-4 dark:invert" />
       ) : (
         <span className="text-xs font-bold">{s.name.slice(0, 2)}</span>
       )}

@@ -7,7 +7,7 @@ import { Section, FilterTabs, categoriesOf } from "./Section";
 
 function Card({ c }: { c: Certificate }) {
   return (
-    <div className="w-64 shrink-0 overflow-hidden rounded-2xl border border-line bg-white">
+    <div className="w-64 shrink-0 overflow-hidden rounded-2xl border border-line bg-card">
       <div className="relative aspect-[16/10] bg-soft">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {c.image && <img src={c.image} alt={c.title} className="h-full w-full object-cover" loading="lazy" />}
@@ -43,7 +43,7 @@ export function Certificates() {
   const half = Math.ceil(shown.length / 2);
   return (
     <Section id="certificates" eyebrow={t({ th: "ความสำเร็จ", en: "Achievements" })} title={t({ th: "เกียรติบัตร", en: "My" })} accent={t({ th: "ของผม", en: "Certificates" })}>
-      <div className="mx-auto mb-6 flex max-w-sm items-center gap-2 rounded-full border border-line bg-white px-4 py-2.5">
+      <div className="mx-auto mb-6 flex max-w-sm items-center gap-2 rounded-full border border-line bg-card px-4 py-2.5">
         <Search size={16} className="text-muted2" />
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t({ th: "ค้นหาเกียรติบัตร...", en: "Search certificates..." })} className="w-full bg-transparent text-sm outline-none" />
       </div>

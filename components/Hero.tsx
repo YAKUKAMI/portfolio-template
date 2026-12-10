@@ -7,7 +7,7 @@ import { Eyebrow, SocialIcon } from "./Section";
 function HireBadge() {
   const text = "HIRE ME • HIRE ME • ";
   return (
-    <a href="#contact" className="relative flex h-24 w-24 items-center justify-center rounded-full bg-white shadow-lg">
+    <a href="#contact" className="relative flex h-24 w-24 items-center justify-center rounded-full bg-card shadow-lg">
       <svg viewBox="0 0 100 100" className="spin-slow absolute inset-0">
         <defs><path id="circle" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0" /></defs>
         <text className="fill-ink text-[10px] font-bold tracking-[4px]"><textPath href="#circle" textLength="224" lengthAdjust="spacing">{text}</textPath></text>
@@ -48,7 +48,7 @@ export function Hero() {
           ) : (
             <div className="relative h-[420px] w-[300px]" />
           )}
-          <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full bg-white p-1.5 shadow-lg">
+          <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full bg-card p-1.5 shadow-lg">
             <a href="#projects" className="flex items-center gap-3 whitespace-nowrap rounded-full bg-navy py-2 pl-5 pr-2 text-sm font-semibold text-white">
               {t({ th: "ผลงาน", en: "Portfolio" })}
               <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary"><ArrowRight size={14} /></span>

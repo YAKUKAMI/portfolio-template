@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Noto_Sans_Thai } from "next/font/google";
 import { LangProvider } from "@/components/lang";
+import { themeScript } from "@/components/theme";
 import { profile } from "@/data/site";
 import "./globals.css";
 
@@ -11,7 +12,10 @@ export const metadata: Metadata = { title: `${profile.short} | Portfolio`, descr
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="th" className={`${dm.variable} ${thai.variable}`}>
+    <html lang="th" className={`${dm.variable} ${thai.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className="font-sans antialiased">
         <LangProvider>{children}</LangProvider>
       </body>

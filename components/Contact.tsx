@@ -1,7 +1,7 @@
 "use client";
 import { useState, type FormEvent } from "react";
-import { AtSign, Mail, MessageSquare, Send, User } from "lucide-react";
-import { contactChannels, profile, socials } from "@/data/site";
+import { AtSign, Mail, MessageCircle, MessageSquare, Send, User } from "lucide-react";
+import { contactChannels, discord, profile, socials } from "@/data/site";
 import { useLang } from "./lang";
 import { Section, SocialIcon } from "./Section";
 
@@ -27,20 +27,24 @@ export function Contact() {
       sub={t({ th: "มีโปรเจกต์ ไอเดีย หรืออยากคุยเรื่อง collaboration ทักมาได้เลย", en: "Have a project, an idea, or a collaboration in mind? Reach out." })}
     >
       <div className="grid gap-5 md:grid-cols-2">
-        <div className="rounded-3xl border border-line bg-white p-6">
+        <div className="rounded-3xl border border-line bg-card p-6">
           <p className="text-[11px] font-semibold tracking-widest text-primary">CONTACT</p>
           <h3 className="mt-1 text-lg font-bold">{profile.short}</h3>
           <div className="mt-6 space-y-3 rounded-2xl border border-line bg-soft p-5">
             <a href={`mailto:${profile.email}`} className="flex items-center gap-3 text-sm">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-primary"><Mail size={16} /></span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-card text-primary"><Mail size={16} /></span>
               {profile.email}
             </a>
+            <p className="flex items-center gap-3 text-sm">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-card text-primary"><MessageCircle size={16} /></span>
+              Discord: {discord}
+            </p>
           </div>
           <p className="mb-3 mt-6 text-xs text-muted2">{t({ th: "ช่องทางอื่น", en: "Other channels" })}</p>
           <div className="flex flex-wrap gap-2">{socials.map((s) => <SocialIcon key={s.name} s={s} size={40} />)}</div>
         </div>
 
-        <form onSubmit={handleSubmit} className="rounded-3xl border border-line bg-white p-6">
+        <form onSubmit={handleSubmit} className="rounded-3xl border border-line bg-card p-6">
           <p className="text-[11px] text-primary">{t({ th: "แบบฟอร์มติดต่อ", en: "Contact form" })}</p>
           <h3 className="mt-1 text-xl font-bold">{t({ th: "ส่งข้อความหาได้ตรงนี้", en: "Send me a message" })}</h3>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">

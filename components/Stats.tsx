@@ -1,11 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Award, Cpu, Eye, TrendingUp, Users, type LucideIcon } from "lucide-react";
+import { Award, Cpu, FolderGit2, TrendingUp, Users, type LucideIcon } from "lucide-react";
 import { stats } from "@/data/site";
 import { useLang } from "./lang";
 import { Eyebrow } from "./Section";
 
-const icons: Record<string, LucideIcon> = { Award, Cpu, Eye, TrendingUp, Users };
+const icons: Record<string, LucideIcon> = { Award, Cpu, FolderGit2, TrendingUp, Users };
 
 const compact = (n: number) => (n >= 1e6 ? `${Math.round(n / 1e6)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : `${n}`);
 
@@ -43,7 +43,7 @@ export function Stats() {
         </div>
         <p className="text-xs text-muted">{t({ th: "ประสบการณ์และผลงาน", en: "Experience and results" })}</p>
       </div>
-      <div className="grid grid-cols-2 overflow-hidden rounded-3xl border border-line bg-white md:grid-cols-5">
+      <div className="grid grid-cols-2 overflow-hidden rounded-3xl border border-line bg-card md:grid-cols-5">
         {stats.map((s, i) => {
           const Icon = icons[s.icon];
           return (

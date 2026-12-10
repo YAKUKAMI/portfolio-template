@@ -1,7 +1,10 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-bg: #f4f7fb;
+  --color-card: #ffffff;
   --color-ink: #0b1728;
   --color-navy: #0a2446;
   --color-primary: #004f9d;
@@ -13,6 +16,20 @@
   --font-sans: var(--font-dm), var(--font-thai), ui-sans-serif, system-ui, sans-serif;
 }
 
+/* Dark theme: same token names, so components need no per-color dark: classes */
+.dark {
+  --color-bg: #07111f;
+  --color-card: #0d1b2e;
+  --color-ink: #e6eef8;
+  --color-navy: #0a2446;
+  --color-primary: #3b8ae0;
+  --color-soft: #12243d;
+  --color-muted: #a3b6cd;
+  --color-muted2: #7f95b2;
+  --color-line: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}
+
 html { scroll-behavior: smooth; }
 body { background: var(--color-bg); color: var(--color-ink); overflow-x: hidden; }
 
@@ -21,6 +38,11 @@ body { background: var(--color-bg); color: var(--color-ink); overflow-x: hidden;
     linear-gradient(to right, rgba(10, 36, 70, 0.06) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(10, 36, 70, 0.06) 1px, transparent 1px);
   background-size: 96px 96px;
+}
+.dark .grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
 }
 
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }

@@ -7,59 +7,61 @@ export type T = { th: string; en: string };
 const asset = (path: string) => `/portfolio-template${path}`;
 
 export const profile = {
-  name: { th: "ชื่อ นามสกุล", en: "Your Name" },
+  name: { th: "พัชรดนัย สุขยุคล", en: "Patcharadanai Sukyukol" },
   short: "เซน",
-  role: { th: "Frontend Developer & Designer", en: "Frontend Developer & Designer" },
-  tagline: {
-    th: "ความสำเร็จไม่ได้ขึ้นอยู่กับอายุ แต่มาจากความคิด",
-    en: "Success doesn't depend on age. It comes from how you think.",
-  },
+  role: { th: "Student Developer · AI & Web", en: "Student Developer · AI & Web" },
+  tagline: { th: "ทุกคนล้วนเป็นนักประดิษฐ์", en: "Everyone is an inventor." },
   highlight: { value: "22+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
   bio: {
-    th: "เล่าเรื่องของคุณที่นี่ เริ่มเขียนโค้ดได้ยังไง ทำอะไรมาบ้าง และเชื่อในอะไร",
-    en: "Tell your story here: how you started coding, what you've built, and what you believe in.",
+    th: "ผมเริ่มจากทำโปรเจกต์คอมพิวเตอร์เล็กๆ ลองทดลองหลายอย่าง และพัฒนาเว็บเปิดเพลงตามสายให้โรงเรียน สิ่งที่ภูมิใจที่สุดคือเว็บรวมข่าวเกี่ยวกับน้ำปนเปื้อน ที่ผู้ใช้บอกว่าช่วยเขาได้จริง นอกจากเขียนโค้ด ผมชอบเกม ดนตรี หุ่นยนต์ และการเงิน",
+    en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The work I'm proudest of is a news hub about contaminated water that users told me genuinely helped them. Outside coding, I enjoy games, music, robotics and finance.",
   },
-  quote: { th: "ทุกคนสามารถเป็นนวัตกรได้", en: "Anyone can be an innovator." },
+  quote: { th: "ผมอยากเปลี่ยนประเทศไทย ให้เป็นประเทศแนวหน้าของโลก", en: "I want to change Thailand into one of the world's leading nations." },
   photo: asset("/me.png"),
   cv: "", // e.g. asset("/files/cv.pdf")
-  email: "you@example.com",
+  email: "patcharadanai@z2zs.space",
   info: [
-    { label: { th: "ชื่อ", en: "Name" }, value: "Your Name" },
-    { label: { th: "ชื่อเล่น", en: "Nickname" }, value: "เซน" },
-    { label: { th: "โรงเรียน", en: "School" }, value: "-" },
-    { label: { th: "อีเมล", en: "Email" }, value: "you@example.com" },
+    { label: { th: "ชื่อ", en: "Name" }, value: { th: "พัชรดนัย สุขยุคล", en: "Patcharadanai Sukyukol" } },
+    { label: { th: "ชื่อเล่น", en: "Nickname" }, value: { th: "เซน", en: "Zen" } },
+    { label: { th: "อายุ", en: "Age" }, value: { th: "17 ปี", en: "17" } },
+    { label: { th: "โรงเรียน", en: "School" }, value: { th: "โรงเรียนวิทยาศาสตร์จุฬาภรณราชวิทยาลัย พิษณุโลก", en: "Princess Chulabhorn Science High School Phitsanulok" } },
+    { label: { th: "ภาษา", en: "Languages" }, value: { th: "ไทย, อังกฤษ (EF SET B1)", en: "Thai, English (EF SET B1)" } },
+    { label: { th: "อีเมล", en: "Email" }, value: { th: "patcharadanai@z2zs.space", en: "patcharadanai@z2zs.space" } },
   ],
 };
 
-export const services = ["Frontend", "UI/UX Design", "MVP & SaaS", "Business Systems", "Web Development"];
-export const marquee = ["Web Development", "UI/UX Design", "Business Systems", "MVP & SaaS", "AI", "Python"];
+export const services = ["Web Development", "Coding Tutor", "Algorithms", "AI / Deep Learning"];
+export const marquee = ["Web Development", "AI", "Python", "C++", "Algorithms", "Robotics", "Next.js"];
 
 // icon: slug from https://simpleicons.org (omit to show text instead)
 export const socials = [
-  { name: "Facebook", url: "https://facebook.com/", icon: "facebook" },
-  { name: "Instagram", url: "https://instagram.com/", icon: "instagram" },
   { name: "GitHub", url: "https://github.com/YAKUKAMI", icon: "github" },
-  { name: "Discord", url: "https://discord.com/", icon: "discord" },
+  { name: "Instagram", url: "https://instagram.com/zenjapainai", icon: "instagram" },
+  { name: "LINE", url: "https://line.me/ti/p/62E3WhyHqq", icon: "line" },
 ];
+
+// Shown as text: Discord has no public profile link by username
+export const discord = "kaminozen";
 
 // icon: lucide-react icon name, see components/Stats.tsx
 export const stats = [
-  { value: 5, suffix: "+", icon: "Cpu", label: { th: "Years In Tech", en: "Years In Tech" }, sub: { th: "ในสายเทคโนโลยี", en: "in technology" } },
-  { value: 22, suffix: "", icon: "Award", label: { th: "Certificates", en: "Certificates" }, sub: { th: "รวมเกียรติบัตรทั้งหมด", en: "certificates earned" } },
-  { value: 9, suffix: "", icon: "TrendingUp", label: { th: "Competitions", en: "Competitions" }, sub: { th: "รายการแข่งขันที่เข้าร่วม", en: "competitions entered" } },
-  { value: 1000, suffix: "+", icon: "Users", label: { th: "Users", en: "Users" }, sub: { th: "ผู้ใช้งานผลงาน", en: "people using my work" } },
-  { value: 10000, suffix: "+", icon: "Eye", label: { th: "Total Views", en: "Total Views" }, sub: { th: "ยอดวิวรวมทุกช่องทาง", en: "across all channels" } },
+  { value: 3, suffix: "+", icon: "Cpu", label: { th: "Years Coding", en: "Years Coding" }, sub: { th: "ปีที่เขียนโค้ด", en: "years of coding" } },
+  { value: 20, suffix: "+", icon: "FolderGit2", label: { th: "Projects", en: "Projects" }, sub: { th: "โปรเจกต์ที่ทำ", en: "projects built" } },
+  { value: 18, suffix: "", icon: "TrendingUp", label: { th: "Competitions", en: "Competitions" }, sub: { th: "รายการแข่งขันที่เข้าร่วม", en: "competitions entered" } },
+  { value: 4, suffix: "", icon: "Award", label: { th: "Awards", en: "Awards" }, sub: { th: "รางวัลที่ได้รับ", en: "awards won" } },
+  { value: 500, suffix: "+", icon: "Users", label: { th: "Users", en: "Users" }, sub: { th: "ผู้ใช้งานผลงาน", en: "people using my work" } },
 ];
 
 export type Project = {
   title: string;
-  subtitle: string;
+  subtitle: T;
   year: string;
   category: string;
   featured?: boolean;
   active: boolean;
   desc: T;
   tags: string[];
+  award?: T;
   image?: string;
   url?: string;
 };
@@ -67,52 +69,76 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Brain Tumor Segmentation",
-    subtitle: "MRI Decision-Support System",
+    subtitle: { th: "ระบบช่วยระบุตำแหน่งเนื้องอกในสมองจากภาพ MRI", en: "Brain tumor localization from MRI scans" },
     year: "2026",
-    category: "Innovation Project",
+    category: "Innovation / AI",
     featured: true,
     active: true,
-    desc: { th: "ระบบช่วยระบุตำแหน่งเนื้องอกในสมองจากภาพ MRI ด้วย Attention U-Net", en: "Locates brain tumors in MRI scans with an Attention U-Net." },
-    tags: ["Python", "Deep Learning", "U-Net"],
+    desc: {
+      th: "โมเดล AI แบ่งส่วนเนื้องอกจากภาพ MRI พร้อมเว็บต้นแบบแสดงผล โมเดล V4 ได้ค่า Dice เฉลี่ยประมาณ 0.94 บนชุดข้อมูลพัฒนา ผมทำตั้งแต่เตรียมข้อมูล ทดลองโมเดล ประเมินผล ไปจนถึงทำเว็บ",
+      en: "An AI model that segments tumors in MRI scans, with a prototype web viewer. Model V4 reaches a mean Dice of about 0.94 on the development set. I worked on data prep, model experiments, evaluation and the web prototype.",
+    },
+    tags: ["Python", "nnU-Net", "SwinUNETR"],
+    award: { th: "นำเสนอที่ KOSEN Nagano College ประเทศญี่ปุ่น", en: "Presented at KOSEN Nagano College, Japan" },
+    image: asset("/kosen/presentation.jpg"),
+    url: "https://github.com/YAKUKAMI/TUMA---AI-assistant-project",
   },
   {
-    title: "Project Two",
-    subtitle: "Web App",
-    year: "2025",
+    title: "Waree Information",
+    subtitle: { th: "เว็บรวมข่าวเกี่ยวกับน้ำปนเปื้อน", en: "News hub on contaminated water" },
+    year: "2026",
     category: "Web Development",
     active: true,
-    desc: { th: "เว็บแอปตัวอย่าง", en: "An example web app." },
-    tags: ["Next.js", "TypeScript"],
-  },
-  {
-    title: "Project Three",
-    subtitle: "Logo Design",
-    year: "2024",
-    category: "Graphic Design",
-    active: false,
-    desc: { th: "งานออกแบบโลโก้", en: "Logo design work." },
-    tags: ["Figma"],
+    desc: {
+      th: "เว็บไซต์รวมข่าวเกี่ยวกับน้ำปนเปื้อน ผู้ใช้บอกว่าเว็บนี้ช่วยเขาได้จริง",
+      en: "A website collecting news about contaminated water. Users said it genuinely helped them.",
+    },
+    tags: ["Web"],
   },
 ];
 
-// icon: slug from https://devicon.dev
+export const experience = {
+  kosen: {
+    title: { th: "นำเสนอโครงงานที่ KOSEN Nagano College", en: "Project presentation at KOSEN Nagano College" },
+    place: { th: "ประเทศญี่ปุ่น · 2026", en: "Japan · 2026" },
+    story: {
+      th: "ไปนำเสนอโครงงาน Brain Tumor Segmentation และได้แลกเปลี่ยนความรู้ทางวิทยาศาสตร์กับอาจารย์และเพื่อนชาวญี่ปุ่น",
+      en: "Presented the Brain Tumor Segmentation project and exchanged scientific ideas with Japanese teachers and students.",
+    },
+    photos: [asset("/kosen/team.jpg"), asset("/kosen/visit.jpg")],
+  },
+  activities: [
+    { th: "สภานักเรียน ตำแหน่งโสตทัศนูปกรณ์", en: "Student council, audio-visual officer" },
+    { th: "สตาฟงาน Thailand-Japan Game Programming Hackathon 2026", en: "Staff, Thailand-Japan Game Programming Hackathon 2026" },
+  ],
+};
+
+// icon: slug from https://devicon.dev (omit to show initials)
 export const skills = {
   programming: [
     { name: "Python", icon: "python" },
-    { name: "JavaScript", icon: "javascript" },
+    { name: "C++", icon: "cplusplus" },
+    { name: "C", icon: "c" },
+    { name: "C#", icon: "csharp" },
+    { name: "Lua", icon: "lua" },
+    { name: "Rust", icon: "rust" },
     { name: "TypeScript", icon: "typescript" },
+    { name: "JavaScript", icon: "javascript" },
     { name: "React", icon: "react" },
     { name: "Next.js", icon: "nextjs" },
-    { name: "Tailwind CSS", icon: "tailwindcss" },
     { name: "HTML", icon: "html5" },
     { name: "CSS", icon: "css3" },
   ],
   software: [
-    { name: "Git", icon: "git" },
-    { name: "Figma", icon: "figma" },
-    { name: "Photoshop", icon: "photoshop" },
     { name: "VS Code", icon: "vscode" },
+    { name: "Git", icon: "git" },
+    { name: "Docker", icon: "docker" },
+    { name: "Figma", icon: "figma" },
+    { name: "Canva", icon: "canva" },
+    { name: "CapCut" },
+    { name: "Microsoft 365" },
   ],
+  ai: [{ name: "ChatGPT" }, { name: "Claude" }, { name: "Gemini" }, { name: "Cursor" }, { name: "Grok" }, { name: "Muse" }, { name: "Z.ai" }],
 };
 
 export type Certificate = { title: string; issuer: string; category: string; image?: string };
@@ -145,4 +171,4 @@ export const certificates: Certificate[] = [
   { title: "EF SET English Certificate – B1 Intermediate", issuer: "EF SET", category: "Language", image: cer("ef-set") },
 ];
 
-export const contactChannels = ["Email", "Instagram", "Discord", "Facebook", "LINE"];
+export const contactChannels = ["Email", "Instagram", "Discord", "LINE"];

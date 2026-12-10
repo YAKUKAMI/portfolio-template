@@ -26,7 +26,7 @@ export function About() {
           {profile.info.map((row) => (
             <div key={row.label.en} className="flex gap-6 border-b border-line py-3 text-sm">
               <dt className="w-20 shrink-0 text-muted2">{t(row.label)}</dt>
-              <dd className="font-medium">{row.value}</dd>
+              <dd className="font-medium">{t(row.value)}</dd>
             </div>
           ))}
         </dl>
