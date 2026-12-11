@@ -10,7 +10,7 @@ export const profile = {
   name: { th: "พัชรดนัย สุขยุคล", en: "Patcharadanai Sukyukol" },
   short: "เซน",
   brand: "Zen", // navbar logo, top-left
-  role: { th: "Student Developer · Founder of z2zs", en: "Student Developer · Founder of z2zs" },
+  role: { th: "AI & Python Developer · Founder of z2zs", en: "AI & Python Developer · Founder of z2zs" },
   tagline: { th: "ทุกคนล้วนเป็นนักประดิษฐ์", en: "Everyone is an inventor." },
   highlight: { value: "22+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
   bio: {
