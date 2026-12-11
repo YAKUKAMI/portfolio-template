@@ -10,12 +10,12 @@ export const profile = {
   name: { th: "พัชรดนัย สุขยุคล", en: "Patcharadanai Sukyukol" },
   short: "เซน",
   brand: "Zen", // navbar logo, top-left
-  role: { th: "Student Developer · CFO & Founder of z2zs", en: "Student Developer · CFO & Founder of z2zs" },
+  role: { th: "Student Developer · Founder of z2zs", en: "Student Developer · Founder of z2zs" },
   tagline: { th: "ทุกคนล้วนเป็นนักประดิษฐ์", en: "Everyone is an inventor." },
   highlight: { value: "22+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
   bio: {
-    th: "ผมเริ่มต้นจากการทำโปรเจกต์คอมพิวเตอร์เล็กๆ ได้ทดลองอะไรหลายๆ อย่าง และพัฒนาเว็บสำหรับเปิดเพลงตามสายให้โรงเรียน จนปัจจุบันกลุ่มคนที่ช่วยกันทำโปรเจกต์นั้นได้กลายเป็นทีม และทุกงานที่ลงแข่งแบบทีม ผมมักจะเป็นหัวหน้าทีม งานที่ดีสำหรับผมไม่ใช่แค่งานที่ใช้งานได้ แต่ต้องใช้ง่าย น่าเชื่อถือ และแก้ปัญหาให้ผู้ใช้ได้จริง ตอนนี้ผมกำลังศึกษาอยู่ที่ จภ.พิษณุโลก และเป็น CFO & Founder of z2zs",
-    en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I usually lead the teams I compete with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am CFO & Founder of z2zs.",
+    th: "ผมเริ่มต้นจากการทำโปรเจกต์คอมพิวเตอร์เล็กๆ ได้ทดลองอะไรหลายๆ อย่าง และพัฒนาเว็บสำหรับเปิดเพลงตามสายให้โรงเรียน จนปัจจุบันกลุ่มคนที่ช่วยกันทำโปรเจกต์นั้นได้กลายเป็นทีม และทุกงานที่ลงแข่งแบบทีม ผมมักจะเป็นหัวหน้าทีม งานที่ดีสำหรับผมไม่ใช่แค่งานที่ใช้งานได้ แต่ต้องใช้ง่าย น่าเชื่อถือ และแก้ปัญหาให้ผู้ใช้ได้จริง ตอนนี้ผมกำลังศึกษาอยู่ที่ จภ.พิษณุโลก และเป็น Founder of z2zs",
+    en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I usually lead the teams I compete with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am the Founder of z2zs.",
   },
   quote: { th: "ผมอยากเปลี่ยนประเทศไทย ให้เป็นประเทศแนวหน้าของโลก", en: "I want to change Thailand into one of the world's leading nations." },
   heroPhoto: asset("/me.png"),
@@ -27,7 +27,7 @@ export const profile = {
     { label: { th: "ชื่อเล่น", en: "Nickname" }, value: { th: "เซน", en: "Zen" } },
     { label: { th: "อายุ", en: "Age" }, value: { th: "17 ปี", en: "17" } },
     { label: { th: "โรงเรียน", en: "School" }, value: { th: "โรงเรียนวิทยาศาสตร์จุฬาภรณราชวิทยาลัย พิษณุโลก", en: "Princess Chulabhorn Science High School Phitsanulok" } },
-    { label: { th: "ตำแหน่ง", en: "Position" }, value: { th: "CFO & Founder of z2zs", en: "CFO & Founder of z2zs" } },
+    { label: { th: "ตำแหน่ง", en: "Position" }, value: { th: "Founder of z2zs", en: "Founder of z2zs" } },
     { label: { th: "อีเมล", en: "Email" }, value: { th: "patcharadanai@z2zs.space", en: "patcharadanai@z2zs.space" } },
   ],
 };
