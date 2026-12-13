@@ -31,7 +31,6 @@ export function Projects() {
   return (
     <Section
       id="projects"
-      eyebrow={t({ th: "ผลงาน", en: "Portfolio" })}
       title={t({ th: "โปรเจกต์", en: "My" })}
       accent={t({ th: "ของผม", en: "Projects" })}
       sub={t({ th: "ผลงานและโปรเจกต์ที่ผ่านมา", en: "Past work and projects" })}

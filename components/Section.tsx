@@ -1,21 +1,11 @@
 import type { ReactNode } from "react";
 
-export function Eyebrow({ children }: { children: ReactNode }) {
-  return (
-    <p className="flex items-center gap-3 text-sm text-ink">
-      <span className="h-px w-8 bg-primary" />
-      {children}
-    </p>
-  );
-}
-
 // Centered section header: "title <accent in italic blue>"
-export function Section({ id, eyebrow, title, accent, sub, children }: { id: string; eyebrow: string; title: string; accent: string; sub?: string; children: ReactNode }) {
+export function Section({ id, title, accent, sub, children }: { id: string; title: string; accent: string; sub?: string; children: ReactNode }) {
   return (
     <section id={id} className="mx-auto max-w-6xl scroll-mt-24 px-6 py-20">
       <div className="mb-10 flex flex-col items-center text-center">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h2 className="mt-3 text-4xl font-bold md:text-5xl">
+        <h2 className="text-4xl font-bold md:text-5xl">
           {title} <span className="italic text-primary">{accent}</span>
         </h2>
         {sub && <p className="mt-3 text-muted">{sub}</p>}

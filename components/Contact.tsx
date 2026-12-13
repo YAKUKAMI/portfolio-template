@@ -21,7 +21,6 @@ export function Contact() {
   return (
     <Section
       id="contact"
-      eyebrow={t({ th: "ติดต่อ", en: "Get in touch" })}
       title={t({ th: "ติดต่อ", en: "Contact" })}
       accent={t({ th: "ผม", en: "Me" })}
       sub={t({ th: "มีโปรเจกต์ ไอเดีย หรืออยากคุยเรื่อง collaboration ทักมาได้เลย", en: "Have a project, an idea, or a collaboration in mind? Reach out." })}

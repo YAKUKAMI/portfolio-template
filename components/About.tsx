@@ -2,7 +2,6 @@
 import { ArrowRight, ArrowUpRight, Download } from "lucide-react";
 import { profile } from "@/data/site";
 import { useLang } from "./lang";
-import { Eyebrow } from "./Section";
 
 export function About() {
   const { t } = useLang();
@@ -13,8 +12,7 @@ export function About() {
         <img src={profile.aboutPhoto} alt="" className="absolute inset-0 h-full w-full object-cover" />
       </div>
       <div>
-        <Eyebrow>{t({ th: "เกี่ยวกับผม", en: "About me" })}</Eyebrow>
-        <h2 className="mt-3 text-3xl font-bold md:text-4xl">
+        <h2 className="text-3xl font-bold md:text-4xl">
           {t({ th: "สวัสดีครับ ผม", en: "Hi, I'm " })}
           {profile.short}
         </h2>

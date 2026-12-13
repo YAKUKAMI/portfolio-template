@@ -8,7 +8,7 @@ export function Experience() {
   const { t } = useLang();
   const { highlights, activities } = experience;
   return (
-    <Section id="experience" eyebrow={t({ th: "ประสบการณ์", en: "Experience" })} title={t({ th: "กิจกรรม", en: "Activities &" })} accent={t({ th: "และประสบการณ์", en: "Experience" })}>
+    <Section id="experience" title={t({ th: "กิจกรรม", en: "Activities &" })} accent={t({ th: "และประสบการณ์", en: "Experience" })}>
       <div className="grid gap-5 md:grid-cols-[3fr_2fr]">
         <div className="space-y-5">
           {highlights.map((h) => (

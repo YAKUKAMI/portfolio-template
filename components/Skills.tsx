@@ -33,7 +33,7 @@ function Card({ title, Icon, items, wide }: { title: string; Icon: LucideIcon; i
 export function Skills() {
   const { t } = useLang();
   return (
-    <Section id="skills" eyebrow={t({ th: "ความเชี่ยวชาญ", en: "Expertise" })} title={t({ th: "ทักษะ", en: "My" })} accent={t({ th: "ของผม", en: "Skills" })}>
+    <Section id="skills" title={t({ th: "ทักษะ", en: "My" })} accent={t({ th: "ของผม", en: "Skills" })}>
       <div className="grid gap-5 md:grid-cols-2">
         <Card wide title={t({ th: "ทักษะด้านโปรแกรมมิ่ง", en: "Programming" })} Icon={Code2} items={skills.programming} />
         <Card title={t({ th: "เครื่องมือ", en: "Tools" })} Icon={Wrench} items={skills.software} />

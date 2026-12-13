@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from "react";
 import { Award, Cpu, FolderGit2, TrendingUp, Users, type LucideIcon } from "lucide-react";
 import { stats } from "@/data/site";
 import { useLang } from "./lang";
-import { Eyebrow } from "./Section";
 
 const icons: Record<string, LucideIcon> = { Award, Cpu, FolderGit2, TrendingUp, Users };
 
@@ -38,8 +37,7 @@ export function Stats() {
     <section id="stats" className="mx-auto max-w-6xl px-6 py-20">
       <div className="mb-6 flex items-end justify-between">
         <div>
-          <Eyebrow>Highlights</Eyebrow>
-          <h2 className="mt-2 text-2xl font-bold">{t({ th: "ผลลัพธ์การเติบโต", en: "Growth in Numbers" })}</h2>
+          <h2 className="text-2xl font-bold">{t({ th: "ผลลัพธ์การเติบโต", en: "Growth in Numbers" })}</h2>
         </div>
         <p className="text-xs text-muted">{t({ th: "ประสบการณ์และผลงาน", en: "Experience and results" })}</p>
       </div>

@@ -42,7 +42,7 @@ export function Certificates() {
   );
   const half = Math.ceil(shown.length / 2);
   return (
-    <Section id="certificates" eyebrow={t({ th: "ความสำเร็จ", en: "Achievements" })} title={t({ th: "เกียรติบัตร", en: "My" })} accent={t({ th: "ของผม", en: "Certificates" })}>
+    <Section id="certificates" title={t({ th: "เกียรติบัตร", en: "My" })} accent={t({ th: "ของผม", en: "Certificates" })}>
       <div className="mx-auto mb-6 flex max-w-sm items-center gap-2 rounded-full border border-line bg-card px-4 py-2.5">
         <Search size={16} className="text-muted2" />
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t({ th: "ค้นหาเกียรติบัตร...", en: "Search certificates..." })} className="w-full bg-transparent text-sm outline-none" />
