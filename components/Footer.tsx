@@ -21,7 +21,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <h3 className="text-xl font-bold">{profile.short}</h3>
-            <p className="mt-3 max-w-xs text-sm text-white/70">{t(profile.role)}</p>
+            <p className="mt-3 max-w-xs whitespace-pre-line text-sm text-white/70">{t(profile.role)}</p>
           </div>
           <div>
             <p className="mb-3 text-xs text-white/50">{t({ th: "เมนู", en: "Menu" })}</p>

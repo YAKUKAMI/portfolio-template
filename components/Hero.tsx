@@ -2,7 +2,7 @@
 import { ArrowRight, ArrowUpRight, Quote, Sparkles } from "lucide-react";
 import { marquee, profile, projects, services, socials } from "@/data/site";
 import { useLang } from "./lang";
-import { Eyebrow, SocialIcon } from "./Section";
+import { SocialIcon } from "./Section";
 
 function HireBadge() {
   const text = "HIRE ME • HIRE ME • ";
@@ -42,12 +42,12 @@ export function Hero() {
     <section id="home" className="grid-bg relative overflow-hidden pt-28">
       <SideShowcase />
       <div className="mx-auto max-w-6xl px-6 text-center">
-        <div className="flex justify-center"><Eyebrow>{t({ th: "สวัสดีครับ!", en: "Hello!" })}</Eyebrow></div>
+        <p className="text-sm text-ink">{t({ th: "สวัสดีครับ!", en: "Hello!" })}</p>
         <h1 className="mt-4 text-5xl font-bold md:text-7xl">
           {t({ th: "ผม ", en: "I'm " })}
           <span className="italic text-primary">{t(profile.name)}</span>
         </h1>
-        <p className="mt-4 text-lg text-muted">{t(profile.role)}</p>
+        <p className="mt-4 whitespace-pre-line text-lg text-muted">{t(profile.role)}</p>
       </div>
 
       <div className="relative mx-auto mt-6 grid max-w-6xl items-end gap-8 px-6 md:grid-cols-[1fr_auto_1fr]">
