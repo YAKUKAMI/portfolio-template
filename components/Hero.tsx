@@ -1,6 +1,6 @@
 "use client";
 import { ArrowRight, ArrowUpRight, Quote, Sparkles } from "lucide-react";
-import { marquee, profile, services, socials } from "@/data/site";
+import { marquee, profile, projects, services, socials } from "@/data/site";
 import { useLang } from "./lang";
 import { Eyebrow, SocialIcon } from "./Section";
 
@@ -17,10 +17,30 @@ function HireBadge() {
   );
 }
 
+// Faded featured-project cards that fill the empty space beside the title (desktop only).
+function SideShowcase() {
+  const { t } = useLang();
+  const picks = projects.filter((p) => p.featured && p.image).slice(0, 2);
+  const pos = ["left-6 -rotate-6", "right-6 rotate-6"];
+  return (
+    <div className="pointer-events-none absolute inset-x-0 top-36 mx-auto hidden max-w-6xl xl:block">
+      {picks.map((p, i) => (
+        <a key={p.title} href="#projects" className={`pointer-events-auto absolute ${pos[i]} w-52 rounded-2xl bg-card p-2 opacity-60 shadow-lg transition hover:rotate-0 hover:opacity-100`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={p.image} alt="" className="aspect-[4/3] w-full rounded-xl object-cover object-top" />
+          <p className="mt-2 truncate px-1 text-left text-xs font-semibold">{p.title}</p>
+          <p className="truncate px-1 text-left text-[10px] text-muted2">{t(p.award ?? p.subtitle)}</p>
+        </a>
+      ))}
+    </div>
+  );
+}
+
 export function Hero() {
   const { t } = useLang();
   return (
     <section id="home" className="grid-bg relative overflow-hidden pt-28">
+      <SideShowcase />
       <div className="mx-auto max-w-6xl px-6 text-center">
         <div className="flex justify-center"><Eyebrow>{t({ th: "สวัสดีครับ!", en: "Hello!" })}</Eyebrow></div>
         <h1 className="mt-4 text-5xl font-bold md:text-7xl">
