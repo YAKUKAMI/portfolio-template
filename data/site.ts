@@ -12,7 +12,7 @@ export const profile = {
   brand: "Zen", // navbar logo, top-left
   role: { th: "AI & Python Developer\nFounder of z2zs", en: "AI & Python Developer\nFounder of z2zs" },
   tagline: { th: "ทุกคนล้วนเป็นนักประดิษฐ์", en: "Everyone is an inventor." },
-  highlight: { value: "24+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
+  highlight: { value: "25+", label: { th: "เกียรติบัตร", en: "Certificates" }, sub: { th: "จากการแข่งขันและการอบรม", en: "From competitions and training" } },
   bio: {
     th: "ผมเริ่มต้นจากการทำโปรเจกต์คอมพิวเตอร์เล็กๆ ได้ทดลองอะไรหลายๆ อย่าง และพัฒนาเว็บสำหรับเปิดเพลงตามสายให้โรงเรียน จนปัจจุบันกลุ่มคนที่ช่วยกันทำโปรเจกต์นั้นได้กลายเป็นทีม และทุกงานที่ลงแข่งแบบทีม ผมมักจะเป็นหัวหน้าทีม งานที่ดีสำหรับผมไม่ใช่แค่งานที่ใช้งานได้ แต่ต้องใช้ง่าย น่าเชื่อถือ และแก้ปัญหาให้ผู้ใช้ได้จริง ตอนนี้ผมกำลังศึกษาอยู่ที่ จภ.พิษณุโลก และเป็น Founder of z2zs",
     en: "I started with small computer projects, experimenting with many things, and built a web app that runs the school's PA music. The group of friends who built those projects with me has since become a team, and I usually lead the teams I compete with. To me, good work isn't just work that runs: it has to be easy to use, reliable, and truly solve users' problems. I'm currently studying at PCSHS Phitsanulok and am the Founder of z2zs.",
@@ -331,6 +331,7 @@ export const certificates: Certificate[] = [
   { title: "Coding for Beginners", issuer: "Chula MOOC", category: "Programming", image: cer("chula-mooc-coding") },
   { title: "Python for Mathematical Thinking Workshop", issuer: "National Science Week 2025", category: "Programming", image: cer("python-math-workshop") },
   { title: "Game Development with Python", issuer: "ECE, Naresuan University", category: "Programming", image: cer("nu-python-game") },
+  { title: "Basic Human Subject Protection Course (5 Hours)", issuer: "Thai MOOC × Naresuan University", category: "Research", image: cer("thaimooc-human-subject-protection") },
   { title: "POSN Camp 1 – Computer (2026)", issuer: "POSN (สอวน.)", category: "Olympiad Camp", image: cer("posn-camp1-2569") },
   { title: "POSN Camp 1 – Computer (2025)", issuer: "POSN (สอวน.)", category: "Olympiad Camp", image: cer("posn-camp1-2568") },
   { title: "Staff – Thailand-Japan Game Programming Hackathon 2026", issuer: "PCSHS Phitsanulok", category: "Volunteer", image: cer("th-jp-game-hackathon-staff") },
